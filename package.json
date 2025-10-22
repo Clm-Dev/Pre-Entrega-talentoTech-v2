@@ -1,0 +1,13 @@
+{
+  "name": "pre-entrega-talentotech",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start":"node index.js"
+  },
+
+  "author": "Cristian Moyano",
+  "license": "MIT",
+  "type": "module"
+}
